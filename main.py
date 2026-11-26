@@ -19,7 +19,7 @@ def forecast_line():
     return (
         f"In {CITY} today: 4 cm of sideways rain, fog thick "
         "enough to lose Tuesday in, and a 90% chance your "
-        "umbrella files for divorce."
+        "umbrella files for divorce — again."
     )
 
 
